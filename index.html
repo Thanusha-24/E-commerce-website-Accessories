@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopSmart - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+</head>
+<body>
+  
+ <header style="height: 65px;">
+    <div class="header-left">
+      <h1 class="logo" style="padding-left: 30px;">ShopSmart</h1>
+    </div>
+    <nav class="header-center">
+      <ul class="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+        <div class="top-icons">
+          <a href="wishlist.html" style="margin-left: 50px;">
+            <i class="fas fa-heart" style="font-size:28px; color:red;"></i>
+          </a>
+          <a href="cart.html" style="margin-left: 50px;">
+            <i class="fas fa-shopping-cart" style="font-size:28px; color:#00ebc4;"></i>
+          </a>
+         
+       
+         </header>
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h2>Welcome to ShopSmart</h2>
+          <p>Discover the latest gadgets at unbeatable prices.</p>
+          <a href="#products" class="shop-button">Shop Now</a>
+        </div>
+      </section>
+      <h1 style="text-align: center; color: yellowgreen;">Products</h1>
+      <div style="text-align: center; margin-bottom: 20px;">
+        <label for="sort-select">Sort by:</label>
+        <select id="sort-select" onchange="sortProducts()">
+          <option value="default">Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating-desc">Rating: High to Low</option>
+        </select>
+  
+        <label for="filter-select" style="margin-left: 20px;">Filter by Price:</label>
+        <select id="filter-select" onchange="filterProducts()">
+          <option value="all">All</option>
+          <option value="under-1000">Under ₹1000</option>
+          <option value="1000-5000">₹1000 - ₹5000</option>
+          <option value="above-5000">Above ₹5000</option>
+        </select>
+      </div>
+    
+      <div class="products-grid" id="products">
+        <div class="product-card" style="text-align: center;">
+          <img src="headphone.jfif" alt="Wireless Headphones"  class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)" data-name="Wireless Headphones" data-price="999" data-image="headphone.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Wireless Headphones</h3>
+          <p class="price"> Price:₹999</p>
+          <p class="rating"> Rating:4.0 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="phone.webp" alt="Iphone 15 pro" class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)"data-name="Iphone 15 pro" data-price="74999" data-image="phone.webp"><span class="heart-icon">🤍</span></button>
+          <h3>Iphone 15 pro</h3>
+          <p class="price">₹74999</p>
+          <p class="rating">Rating:4.5 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="laptop.jfif" alt="Acer Laptop" class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)"data-name="Acer Laptop" data-price="49999" data-image="laptop.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Acer Laptop</h3>
+          <p class="price">₹49999</p>
+          <p class="rating">Rating:4.5 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="watch.jfif" alt="Smart Watch" class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)"data-name="Smart Watch" data-price="1499" data-image="watch.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Smart Watch</h3>
+          <p class="price">₹1499</p>
+          <p class="rating">Rating:4.5 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="speaker.jfif" alt="Bluetooth Speaker" class="product-image" />
+          <button class="wishlist-btn" onclick="toggleWishlist(this)" data-name="Bluetooth Speaker" data-price="1199" data-image="speaker.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Bluetooth Speaker</h3>
+          <p class="price">₹1199</p>
+          <p class="rating">Rating:4.0 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="mouse.jfif" alt="Wireless Mouse" class="product-image" />
+          <button class="wishlist-btn" onclick="toggleWishlist(this)" data-name="Wireless Mouse" data-price="999" data-image="mouse.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Wireless Mouse</h3>
+          <p class="price">₹999</p>
+          <p class="rating">Rating:4.5 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="charger.jfif" alt="Portable Charger" class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)" data-name="Portable Charger" data-price="1999" data-image="charger.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Portable Charger</h3>
+          <p class="price">₹1999</p>
+          <p class="rating">Raing:4.0 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="keyboard.jfif" alt="Gaming keyboard" class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)" data-name="Gaming keyboard" data-price="2499" data-image="keyboard.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Gaming Keyboard</h3>
+          <p class="price">₹2499</p>
+          <p class="rating">Rating:4.5 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="Tab.jfif" alt="Samsung Tab" class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)"data-name="Samsung Tab" data-price="19999" data-image="tab.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Samsung Tab</h3>
+          <p class="price">₹19999</p>
+          <p class="rating">Rating:4.5 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="camera.jfif" alt="Action Camera" class="product-image"/>
+          <button class="wishlist-btn" onclick="toggleWishlist(this)" data-name="Action Camera" data-price="2999" data-image="camera.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Action Camera</h3>
+          <p class="price">₹2999</p>
+          <p class="rating">Rating:4.0 ⭐</p>
+        </div>
+        <div class="product-card" style="text-align: center;">
+          <img src="fitness.jfif" alt="fitness Tracker" class="product-image" />
+          <button class="wishlist-btn" onclick="toggleWishlist(this)" data-name="Fitness Tracker" data-price="899" data-image="camera.jfif"><span class="heart-icon">🤍</span></button>
+          <h3>Fitness Tracker</h3>
+          <p class="price">₹899</p>
+          <p class="rating">Rating:4.5 ⭐</p>
+          </div>
+          <div class="product-card"style="text-align: center;">
+            <img src="Tv.jpg" alt="Smart Tv" class="product-image"/>
+            <button class="wishlist-btn" onclick="toggleWishlist(this)"data-name="Smart Tv" data-price="29999" data-image="Tv.jpg"><span class="heart-icon">🤍</span></button>
+            <h3>Smart Tv</h3>
+            <p class="price">₹29999</p>
+            <p class="rating">Rating:4.5 ⭐</p>
+          </div>
+        
+
+      </div>
+      <section class="about-section" id="about">
+        <h2 style="color:orange">About ShopSmart</h2>
+        <p>
+          ShopSmart is your one-stop online shop for the best in tech and electronics.
+          Our mission is to make shopping smart, affordable, and easy.
+          We handpick each product to ensure top quality, performance, and customer satisfaction.
+        </p>
+        <p>
+          Whether you're a gadget lover, a student, or a tech professional — we have something for everyone.
+          Trust, speed, and satisfaction are at the core of everything we do.
+        </p>
+      </section>
+    </main>
+ 
+
+  <footer>
+    <p>&copy; 2025 ShopSmart. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+  
+</body>
+</html>
